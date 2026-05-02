@@ -1,0 +1,7 @@
+[project]
+name = "im"
+version = "0.1.0"
+description = "im cli"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
